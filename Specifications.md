@@ -23,19 +23,22 @@
 ## Primary
 
 - Blog
-- Category filter of the blog
-- Blog administration
+- Create/Modify/Delete posts
+- Category filter for the posts in the blog (quotes and/or keywords)
+- Blog et posts administration for admins and mods
 - Fetch Financial Quotes
-- Display Financial Quotes per search
+- Display Financial Quotes
 - Show graph for time period
 - Show progression (+/- xx%) for a specific time
 - Show comments (blog posts related to the quote)
-- Show prediction of the blog post author
-- Give the global median of predictions depending of the authors and time
-- 
+- Show prediction of the blog post author and timelapse
+- Give the global statistics for the predictions depending of the authors and time
+- Place the post in the graph as a point
 
 ## Secondary
 
 - Add a rating to the author
 - Fetch information from websites like New York Times Finances (prediction and details for it)
-- 
+- Analysis and extract information from the posts
+- Do statistics of the predictions accuracy for authors
+- Populate fake authors, posts, and predictions
