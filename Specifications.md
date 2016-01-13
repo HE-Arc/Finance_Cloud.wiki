@@ -33,7 +33,7 @@
 - Show comments (blog posts related to the quote)
 - Show prediction of the blog post author and timelapse
 - Give the global statistics for the predictions depending of the authors and time
-- Place the post in the graph as a point
+- Place a post link (as a dot) on the graph of a related quote at creation time
 
 ## Secondary
 
