@@ -4,7 +4,7 @@
 # Index
 
 - [[Specifications]]
-- [[Features]]
+- [[Mockups]]
 - [[Tools]]
 - [[State of art]]
 - [[Project Progression]]
