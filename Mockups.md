@@ -1,35 +1,49 @@
 # Finance View
-## Desktop main
-![](http://imgur.com/gUjyHXW.png)
-
-## Desktop Search
-![](http://imgur.com/5C8bWL9.png)
-
-## Mobile main
-![](http://imgur.com/i1i0w2E.png)
-
-## Navigation
-![](http://imgur.com/0jPTteI.png)
-
+<details> 
+  <summary>Desktop main</summary>
+   ![](http://imgur.com/gUjyHXW.png)
+</details>
+<details> 
+  <summary>Desktop Search</summary>
+   ![](http://imgur.com/5C8bWL9.png)
+</details>
+<details> 
+  <summary>Mobile main</summary>
+   ![](http://imgur.com/i1i0w2E.png)
+</details>
+<details> 
+  <summary>Navigation</summary>
+   ![](http://imgur.com/0jPTteI.png)
+</details>
 
 # Quote View
-## Desktop main
-![](http://imgur.com/LUxPSvL.png)
-
-## Mobile main
-![](http://imgur.com/dT69NeD.png)
-
-## Navigation
-![](http://imgur.com/X8mGpsq.png)
+<details> 
+  <summary>Desktop main</summary>
+   ![](http://imgur.com/LUxPSvL.png)
+</details>
+<details> 
+  <summary>Mobile main</summary>
+   ![](http://imgur.com/dT69NeD.png)
+</details>
+<details> 
+  <summary>Navigation</summary>
+   ![](http://imgur.com/X8mGpsq.png)
+</details>
 
 # Blog View
-## Desktop main
-![](http://i.imgur.com/l43CYMD.png)
-## Desktop Search
-![](http://imgur.com/Uttpiht.png)
-
-## Mobile main
-![](http://imgur.com/X4AGDzg.png)
-
-## Navigation
-![](http://imgur.com/25K7BSN.png)
+<details> 
+  <summary>Desktop main</summary>
+   ![](http://imgur.com/l43CYMD.png)
+</details>
+<details> 
+  <summary>Desktop Search</summary>
+   ![](http://imgur.com/Uttpiht.png)
+</details>
+<details> 
+  <summary>Mobile main</summary>
+   ![](http://imgur.com/X4AGDzg.png)
+</details>
+<details> 
+  <summary>Navigation</summary>
+   ![](http://imgur.com/25K7BSN.png)
+</details>
