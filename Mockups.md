@@ -12,6 +12,16 @@
 ![](http://imgur.com/0jPTteI.png)
 
 
+# Quote View
+## Desktop main
+![](http://imgur.com/LUxPSvL.png)
+
+## Mobile main
+![](http://imgur.com/dT69NeD.png)
+
+## Navigation
+![](http://imgur.com/X8mGpsq.png)
+
 # Blog View
 ## Desktop main
 ![](http://i.imgur.com/l43CYMD.png)
