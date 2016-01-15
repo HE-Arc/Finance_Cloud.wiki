@@ -9,7 +9,7 @@
 - 13th January:
  - Project validation
 
-- 17th January:
+- 18th January:
  - Have a prototype with 3 key pages
 
 - 17th February:
