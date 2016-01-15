@@ -24,6 +24,7 @@
 
 - Blog
 - Create/Modify/Delete posts
+- User can add prediction percent from a starting date to an ending date
 - Category filter for the posts in the blog (quotes and/or keywords)
 - Blog et posts administration for admins and mods
 - Fetch Financial Quotes
@@ -42,3 +43,4 @@
 - Analysis and extract information from the posts
 - Do statistics of the predictions accuracy for authors
 - Populate fake authors, posts, and predictions
+- Allow at post creation, to place prediction dots on a graph
