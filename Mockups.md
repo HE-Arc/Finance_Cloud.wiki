@@ -74,7 +74,7 @@
 >
 > _Yoan_
 
->> La recherche a été faite ici: https://github.com/HE-Arc/Finance_Cloud/wiki/Tools
+>> La recherche a été faite ici: [[Tools]] 
 >>
 >> _Romain_
 
