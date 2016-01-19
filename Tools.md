@@ -2,7 +2,10 @@
 ## Query squeleton for Yahoo finance api
 
 ```sql
-select * from yahoo.finance.historicaldata where symbol = "YHOO" and startDate = "2009-09-11" and endDate = "2010-03-10"
+select * from yahoo.finance.historicaldata where
+    symbol = "YHOO" and
+    startDate = "2009-09-11" and
+    endDate = "2010-03-10";
 ```
 
 ## Full query with datatables.org interpreter
