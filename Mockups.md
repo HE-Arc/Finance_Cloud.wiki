@@ -65,3 +65,11 @@
   <summary>Navigation</summary>
    ![](http://imgur.com/j3X15EF.png)
 </details>
+
+## Discussion
+
+> Joli mockups, mais vous auriez pu vous concentrer sur 3-4 écrans maximum comme demandé. À mon sens, vous pourriez vous simplifier la vie en ne réalisant pas, dans un premier temps, la partie recherche ainsi que les comptes utilisateur. Gravatar peut vous donner des images de profil ainsi vous pourrez vous concentrer sur les données, les blog posts ainsi que l'interface utilisateur qui permette de comprendre l'idée derrière les "prédictions". Si elle est présente dans les mockups, je n'arrive pas à la comprendre.
+>
+> Avez-vous trouvé des sources de données correctes ? L'API de Yahoo! qui fournit du CSV une fois par jour semble assez facile d'utilisation. En commençant par ça, vous devriez pouvoir avoir quelques semaines de données sur srvz à disposition. `cron` est sur les machines, donc un outil à la `whenever` devrait le faire.
+>
+> _Yoan__
