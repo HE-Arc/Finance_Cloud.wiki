@@ -72,4 +72,4 @@
 >
 > Avez-vous trouvé des sources de données correctes ? L'API de Yahoo! qui fournit du CSV une fois par jour semble assez facile d'utilisation. En commençant par ça, vous devriez pouvoir avoir quelques semaines de données sur srvz à disposition. `cron` est sur les machines, donc un outil à la `whenever` devrait le faire.
 >
-> _Yoan__
+> _Yoan_
