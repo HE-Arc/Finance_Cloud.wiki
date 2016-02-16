@@ -11,10 +11,11 @@
 
 # Week 6
 - learning RoR
+- doing RoR [tutorial](http://guides.rubyonrails.org/getting_started.html)
 
 # Week 7
 - connecting on school server
-- doing RoR [tutorial](http://guides.rubyonrails.org/getting_started.html)
+- completing prototype (TODO: add precision)
 
 # Week 8
 
