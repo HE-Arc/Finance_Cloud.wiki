@@ -1,14 +1,20 @@
 # Week 2
+- Specifications (discussion, comprehension, validation)
+- learning Ruby
 
 # Week 3
+- learning Ruby
 
 # Week 4
 
 # Week 5
 
 # Week 6
+- learning RoR
 
 # Week 7
+- connecting on school server
+- doing RoR [tutorial](http://guides.rubyonrails.org/getting_started.html)
 
 # Week 8
 
