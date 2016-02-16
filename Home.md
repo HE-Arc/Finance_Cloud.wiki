@@ -6,7 +6,7 @@
 - [[Specifications]]
 - [[Mockups]]
 - [[Tools]]
-- [[Worklog Romain]]
+- [[Worklog Romain]]
 - [[Worklog Matthieu]]
 - [[Worklog Fabio]]
 - [[State of art]]
