@@ -34,11 +34,11 @@
 - Deployment on Heroku
 - Problems with the deployment on school server
 
-# Week 8 to Week 11
+# Week 8 to Week 14
 ## Hours: ~20
 - Please follow the commits
 
-# Week 12
+# Week 15
 ## Hours: 5
 - Bootstrapping
 - Added working pagination (I know it's remade...)
