@@ -1,16 +1,21 @@
 # Week 2
+## Hours: 4
 - Made mockups
 
 # Week 3
+## Hours: 2
 - Learning Ruby
 
 # Week 4
+## Hours: 2
 - Learning Ruby
 
 # Week 5
+## Hours: 2
 - Learning Rails
 
 # Week 6
+## Hours: 2
 - Doing some RoR
 - Working on the blog part of the project
   - Articles
@@ -19,6 +24,7 @@
   - Mockup pages with laravel + laravish scss design
 
 # Week 7
+## Hours: 4
 - Initial commit
   - Models: Articles
   - Controllers: Articles, Blog, Pages
@@ -28,18 +34,12 @@
 - Deployment on Heroku
 - Problems with the deployment on school server
 
-# Week 8
-
-# Week 9
-
-# Week 10
-
-# Week 11
+# Week 8 to Week 11
+## Hours: ~20
+- Please follow the commits
 
 # Week 12
-
-# Week 13
-
-# Week 14
-
-# Week 15
+## Hours: 5
+- Bootstrapping
+- Added working pagination (I know it's remade...)
+- Many to Many stocks on users
